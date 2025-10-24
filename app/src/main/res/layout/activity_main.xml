@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+<ScrollView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        >
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="What is Capital of Pakistan?"
+            android:textSize="20sp"
+            android:textAlignment="center"
+            android:layout_marginTop="10dp"
+            android:id="@+id/q1"
+            ></TextView>
+        <RadioGroup
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:id="@+id/R1">
+            <RadioButton
+                android:id="@+id/Lahore"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="Lahore"></RadioButton>
+            <RadioButton
+                android:id="@+id/Karachi"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="Karachi"></RadioButton>
+            <RadioButton
+                android:id="@+id/Peshawar"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="Peshawar"></RadioButton>
+            <RadioButton
+                android:id="@+id/Islamabad"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="Islamabad"
+                ></RadioButton>
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="Is Sun a planet?"
+            android:textSize="20sp"
+            android:textAlignment="center"
+            android:layout_marginTop="10dp"
+            android:id="@+id/q2"
+            ></TextView>
+        <RadioGroup
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:id="@+id/R2">
+            <RadioButton
+                android:id="@+id/Yes"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="Yes"></RadioButton>
+            <RadioButton
+                android:id="@+id/No"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="No"></RadioButton>
+
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="What is the air quality index of Lahore."
+            android:textSize="20sp"
+            android:textAlignment="center"
+            android:layout_marginTop="10dp"
+            android:id="@+id/q3"
+            ></TextView>
+        <RadioGroup
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:id="@+id/R3">
+            <RadioButton
+                android:id="@+id/q123"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="123"></RadioButton>
+            <RadioButton
+                android:id="@+id/q174"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="174"></RadioButton>
+            <RadioButton
+                android:id="@+id/q182"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="182"></RadioButton>
+            <RadioButton
+                android:id="@+id/q200"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="200"
+                ></RadioButton>
+        </RadioGroup>
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="Who is founder of Pakistan?"
+            android:textSize="20sp"
+            android:textAlignment="center"
+            android:layout_marginTop="10dp"
+            android:id="@+id/q4"
+            ></TextView>
+        <RadioGroup
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:id="@+id/R4">
+            <RadioButton
+                android:id="@+id/qad"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="Quaid-e-Azam"></RadioButton>
+            <RadioButton
+                android:id="@+id/ftm"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="Fatima Jinnah"></RadioButton>
+            <RadioButton
+                android:id="@+id/lqk"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="Liaqat Ali Khan"></RadioButton>
+            <RadioButton
+                android:id="@+id/Iqb"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="Allama Iqbal"
+                ></RadioButton>
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="What is independance year of Pakistan?"
+            android:textSize="20sp"
+            android:textAlignment="center"
+            android:layout_marginTop="10dp"
+            android:id="@+id/q5"
+            ></TextView>
+        <RadioGroup
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:id="@+id/R5">
+            <RadioButton
+                android:id="@+id/q1947"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="1947"></RadioButton>
+            <RadioButton
+                android:id="@+id/q1950"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="1950"></RadioButton>
+            <RadioButton
+                android:id="@+id/q1954"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="1954"></RadioButton>
+            <RadioButton
+                android:id="@+id/q1949"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="1949"
+                ></RadioButton>
+        </RadioGroup>
+
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Submit Test"
+            android:layout_marginLeft="120dp"
+            android:id="@+id/submit"
+            ></Button>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text=""
+            android:textSize="20sp"
+            android:textAlignment="center"
+            android:id="@+id/res"></TextView>
+    </LinearLayout>
+</ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
